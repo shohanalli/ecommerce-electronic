@@ -1,0 +1,281 @@
+{
+  "sectionTitle": "All Products",
+  "viewMoreHref": "#",
+  "products": [
+    {
+      "id": 1,
+      "title": "Xoggle aute et pariatur adipisicing nostrud et excepteur",
+      "image": "/image/newproduct3.png",
+      "rating": 3,
+      "oldPrice": 27.27,
+      "price": 18.73,
+      "available": 20,
+      "availablePercent": 40,
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Geeky ipsum esse repreh est consequat",
+      "image": "/image/newproduct2.png",
+      "rating": 4,
+      "oldPrice": 24.55,
+      "price": 17.79,
+      "available": 48,
+      "availablePercent": 65,
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Conjurica ea magna eiusmod esse cupt anim",
+      "image": "/image/newproduct1.png",
+      "rating": 5,
+      "oldPrice": 32.63,
+      "price": 18.03,
+      "available": null,
+      "availablePercent": null,
+      "badge": "Popular"
+    },
+    {
+      "id": 4,
+      "title": "Senmei ipsum dolore eiusmod dolor officia de nisi",
+      "image": "/image/product5.png",
+      "rating": 4,
+      "oldPrice": 20.64,
+      "price": 27.61,
+      "available": 48,
+      "availablePercent": 80,
+      "badge": null
+    },
+    {
+      "id": 1,
+      "title": "Xoggle aute et pariatur adipisicing nostrud et excepteur",
+      "image": "/image/product4.png",
+      "rating": 3,
+      "oldPrice": 27.27,
+      "price": 18.73,
+      "available": 20,
+      "availablePercent": 40,
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Geeky ipsum esse repreh est consequat",
+      "image": "/image/product3.png",
+      "rating": 4,
+      "oldPrice": 24.55,
+      "price": 17.79,
+      "available": 48,
+      "availablePercent": 65,
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Conjurica ea magna eiusmod esse cupt anim",
+      "image": "/image/product2.png",
+      "rating": 5,
+      "oldPrice": 32.63,
+      "price": 18.03,
+      "available": null,
+      "availablePercent": null,
+      "badge": "Popular"
+    },
+    {
+      "id": 4,
+      "title": "Senmei ipsum dolore eiusmod dolor officia de nisi",
+      "image": "/image/product1.png",
+      "rating": 4,
+      "oldPrice": 20.64,
+      "price": 27.61,
+      "available": 48,
+      "availablePercent": 80,
+      "badge": null
+    },
+    {
+      "id": 1,
+      "title": "Xoggle aute et pariatur adipisicing nostrud et excepteur",
+      "image": "/image/newproduct1.png",
+      "rating": 3,
+      "oldPrice": 27.27,
+      "price": 18.73,
+      "available": 20,
+      "availablePercent": 40,
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Geeky ipsum esse repreh est consequat",
+      "image": "/image/newproduct2.png",
+      "rating": 4,
+      "oldPrice": 24.55,
+      "price": 17.79,
+      "available": 48,
+      "availablePercent": 65,
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Conjurica ea magna eiusmod esse cupt anim",
+      "image": "/image/newproduct3.png",
+      "rating": 5,
+      "oldPrice": 32.63,
+      "price": 18.03,
+      "available": null,
+      "availablePercent": null,
+      "badge": "Popular"
+    },
+    {
+      "id": 4,
+      "title": "Senmei ipsum dolore eiusmod dolor officia de nisi",
+      "image": "/image/product5.png",
+      "rating": 4,
+      "oldPrice": 20.64,
+      "price": 27.61,
+      "available": 48,
+      "availablePercent": 80,
+      "badge": null
+    },
+    {
+      "id": 1,
+      "title": "Xoggle aute et pariatur adipisicing nostrud et excepteur",
+      "image": "/image/product4.png",
+      "rating": 3,
+      "oldPrice": 27.27,
+      "price": 18.73,
+      "available": 20,
+      "availablePercent": 40,
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Geeky ipsum esse repreh est consequat",
+      "image": "/image/product3.png",
+      "rating": 4,
+      "oldPrice": 24.55,
+      "price": 17.79,
+      "available": 48,
+      "availablePercent": 65,
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Conjurica ea magna eiusmod esse cupt anim",
+      "image": "/image/product2.png",
+      "rating": 5,
+      "oldPrice": 32.63,
+      "price": 18.03,
+      "available": null,
+      "availablePercent": null,
+      "badge": "Popular"
+    },
+    {
+      "id": 4,
+      "title": "Senmei ipsum dolore eiusmod dolor officia de nisi",
+      "image": "/image/product1.png",
+      "rating": 4,
+      "oldPrice": 20.64,
+      "price": 27.61,
+      "available": 48,
+      "availablePercent": 80,
+      "badge": null
+    },
+    {
+      "id": 1,
+      "title": "Xoggle aute et pariatur adipisicing nostrud et excepteur",
+      "image": "/image/newproduct1.png",
+      "rating": 3,
+      "oldPrice": 27.27,
+      "price": 18.73,
+      "available": 20,
+      "availablePercent": 40,
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Geeky ipsum esse repreh est consequat",
+      "image": "/image/newproduct2.png",
+      "rating": 4,
+      "oldPrice": 24.55,
+      "price": 17.79,
+      "available": 48,
+      "availablePercent": 65,
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Conjurica ea magna eiusmod esse cupt anim",
+      "image": "/image/newproduct3.png",
+      "rating": 5,
+      "oldPrice": 32.63,
+      "price": 18.03,
+      "available": null,
+      "availablePercent": null,
+      "badge": "Popular"
+    },
+    {
+      "id": 1,
+      "title": "Xoggle aute et pariatur adipisicing nostrud et excepteur",
+      "image": "/image/newproduct3.png",
+      "rating": 3,
+      "oldPrice": 27.27,
+      "price": 18.73,
+      "available": 20,
+      "availablePercent": 40,
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Geeky ipsum esse repreh est consequat",
+      "image": "/image/newproduct2.png",
+      "rating": 4,
+      "oldPrice": 24.55,
+      "price": 17.79,
+      "available": 48,
+      "availablePercent": 65,
+      "badge": null
+    },
+    {
+      "id": 3,
+      "title": "Conjurica ea magna eiusmod esse cupt anim",
+      "image": "/image/newproduct1.png",
+      "rating": 5,
+      "oldPrice": 32.63,
+      "price": 18.03,
+      "available": null,
+      "availablePercent": null,
+      "badge": "Popular"
+    },
+    {
+      "id": 4,
+      "title": "Senmei ipsum dolore eiusmod dolor officia de nisi",
+      "image": "/image/product5.png",
+      "rating": 4,
+      "oldPrice": 20.64,
+      "price": 27.61,
+      "available": 48,
+      "availablePercent": 80,
+      "badge": null
+    },
+    {
+      "id": 1,
+      "title": "Xoggle aute et pariatur adipisicing nostrud et excepteur",
+      "image": "/image/product4.png",
+      "rating": 3,
+      "oldPrice": 27.27,
+      "price": 18.73,
+      "available": 20,
+      "availablePercent": 40,
+      "badge": null
+    },
+    {
+      "id": 2,
+      "title": "Geeky ipsum esse repreh est consequat",
+      "image": "/image/product3.png",
+      "rating": 4,
+      "oldPrice": 24.55,
+      "price": 17.79,
+      "available": 48,
+      "availablePercent": 65,
+      "badge": null
+    }
+  ]
+}

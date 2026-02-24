@@ -1,0 +1,19 @@
+[
+  { "name": "Sofa", "image": "/image/category1.png", "href": "#" },
+  { "name": "TV Cabinet", "image": "/image/category2.png", "href": "#" },
+  { "name": "Dining", "image": "/image/category3.png", "href": "#" },
+  { "name": "Wardrobe", "image": "/image/category4.png", "href": "#" },
+  { "name": "Bed", "image": "/image/category5.png", "href": "#" },
+  { "name": "Dressing Table", "image": "/image/category6.png", "href": "#" },
+  { "name": "Door", "image": "/image/category7.png", "href": "#" },
+  { "name": "Divan", "image": "/image/category8.png", "href": "#" },
+
+  { "name": "Office", "image": "/image/category9.png", "href": "#" },
+  { "name": "Kitchen", "image": "/image/category10.png", "href": "#" },
+  { "name": "Lamp", "image": "/image/category11.png", "href": "#" },
+  { "name": "Reading Table", "image": "/image/category12.png", "href": "#" },
+  { "name": "Mattress", "image": "/image/category13.png", "href": "#" },
+  { "name": "Chest Drawers", "image": "/image/category14.png", "href": "#" },
+  { "name": "Windows", "image": "/image/category15.png", "href": "#" },
+  { "name": "Miscellaneous", "image": "/image/category16.png", "href": "#" }
+]

@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Tailwind v4 Theme Extension */
+@theme {
+  --color-primary: 45 111 109;
+  --color-primary-dark: 36 91 89;
+  --color-primary-light: 215 233 232;
+
+  --color-secondary: 0 200 150;
+  --color-accent: 199 161 74;
+
+  --color-background: 255 255 255;
+  --color-background-soft: 248 250 251;
+  --color-border: 229 231 235;
+
+  --color-text: 31 41 55;
+  --color-text-muted: 107 114 128;
+
+  --color-success: 34 197 94;
+  --color-danger: 239 68 68;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+
